@@ -1,3 +1,5 @@
+
+***
 Guides
 
 [Restore/Downgrade a 32-bit device to iOS 8.4.1/6.1.3.](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Restore-32-bit-device)
