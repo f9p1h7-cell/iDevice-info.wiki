@@ -1,6 +1,6 @@
 Q:Why dont we have iOWESS 8 iboot exploit? A: im pretty sure apple patched the main hole that caused an iboot exploit to appear
 
-Q:Whats an iboot exploit A: an exploit thats for iOWESS 6/7 that makes use of the exploit to boot unsigned iOWESS versions
+Q:Whats an iboot exploit A: an exploit thats for iOWESS 6/7/8 that makes use of the exploit to boot unsigned iOWESS versions
 
 Q:Will apple do a another downgrade party? A: we dont know if we will have one but the chances are very low
 
