@@ -9,6 +9,8 @@
 
 [Restore/Downgrade a 32-bit device to other iOS versions using iOS 7 blobs. (powdersn0w)](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Restore-32-bit-device)
 
+[Jailbreaking](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Jailbreaking)
+
 [Restore/Downgrade a 64-bit device to an iOS version I have SHSH blobs for. (futurerestore)](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/futurerestore)
 
 [Jailbreak a 32-bit device on its current iOS version.](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Jailbreaking-with-Legacy-iOS-Kit)
