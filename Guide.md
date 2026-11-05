@@ -17,6 +17,8 @@
 
 [Save SHSH blobs from Cydia servers. (32-bit devices only)](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Save-SHSH-blobs-from-Cydia-servers)
 
+[Hacktivation](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Hacktivation)
+
 [Sideload apps to iOS device on Linux](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Sideloading-on-Linux)
 
 [Activate iOS device](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Activation)
