@@ -7,11 +7,17 @@
 
 [Pwning Using Another iOS Device](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Pwning-Using-Another-iOS-Device)
 
+[Restore iPhone 4 and older](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Restore-iPhone-4-and-older)
+
 [Restore/Downgrade a 32-bit device to an iOS version I have SHSH blobs for.](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Restore-32-bit-device)
+
+[Sideloading on Linux](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Sideloading-on-Linux)
 
 [Restore/Downgrade a 32-bit device to other iOS versions using iOS 7 blobs. (powdersn0w)](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Restore-32-bit-device)
 
 [Jailbreaking](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Jailbreaking)
+
+[UsbLiter8](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/usbliter8)
 
 [Restore/Downgrade a 64-bit device to an iOS version I have SHSH blobs for. (futurerestore)](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/futurerestore)
 
