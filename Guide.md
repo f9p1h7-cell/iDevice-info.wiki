@@ -3,7 +3,9 @@
 
 [Restore/Downgrade an A7 device to iOS 10.3.3.](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Restore-A7-device-to-iOS-10.3.3)
 
-[A12-A13-Tethered.](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/A12-A13-Tethered)
+[A12 A13 Tethered.](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/A12-A13-Tethered)
+
+[Pwning Using Another iOS Device](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Pwning-Using-Another-iOS-Device)
 
 [Restore/Downgrade a 32-bit device to an iOS version I have SHSH blobs for.](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Restore-32-bit-device)
 
