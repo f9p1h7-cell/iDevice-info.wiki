@@ -1,4 +1,5 @@
 [Restore/Downgrade a 32-bit device to iOS 8.4.1/6.1.3.](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Restore-32-bit-device)
+
 [Restore/Downgrade (and hacktivate) an iPhone 2G/3G/3GS/4/4S, iPod touch 1/2/3/4, iPad 1.](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Restore-iPhone-4-and-older)
 
 [Restore/Downgrade an A7 device to iOS 10.3.3.](https://github.com/LukeZGD/Legacy-iOS-Kit/wiki/Restore-A7-device-to-iOS-10.3.3)
